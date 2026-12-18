@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Conheça o kit de viagem com duas malas rígidas em ABS, rodas 360° e uma nécessaire. Veja as cores, compare os tamanhos e escolha o seu conjunto.">
+  <title>Kit de malas de viagem com nécessaire | 3 peças</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="font" href="assets/dm-700Bold.woff" type="font/woff" crossorigin>
+  <link rel="preload" as="image" href="assets/rose.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="loja.js"></script>
+</head>
+<body id="inicio">
+  <header>
+    
+<header class="store-header">
+
+    <div class="store-top">
+        <div class="store-left">
+            <a href="#inicio">Central do Cliente</a>
+            <span>|</span>
+            <a href="#inicio">Ofertas da Semana</a>
+        </div>
+
+        <div class="store-right">
+            <a href="#inicio">ⓘ Ajuda</a>
+            <span>Português (BR)</span>
+        </div>
+    </div>
+
+    <div class="store-main">
+
+       <a href="#inicio" class="store-logo">
+    <img src="assets/LOGO1.png" alt="Logo da loja">
+</a>
+
+        <div class="store-search">
+            <input type="text" placeholder="Buscar produtos" disabled>
+            <button type="button" aria-label="Pesquisar" disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="10" cy="10" r="6"/>
+                    <path d="m15 15 5 5"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="store-actions">
+            <button class="tool" id="share"
+                    aria-label="Compartilhar produto">
+                <span data-icon="share"></span>
+            </button>
+
+            <button class="tool" id="cart"
+                    aria-label="Abrir carrinho"
+                    aria-haspopup="dialog">
+                <span data-icon="cart"></span>
+                <span id="badge">0</span>
+            </button>
+        </div>
+
+    </div>
+
+</header>
+
+  </header>
+  <main class="wrap">
+    <section class="product" aria-labelledby="title">
+      <div class="gallery" role="region" aria-label="Fotos do produto" aria-roledescription="carrossel">
+        <div class="picture" id="picture">
+          <button id="enlarge" aria-label="Ampliar foto do kit" aria-haspopup="dialog">
+            <img id="mainPhoto" src="assets/rose.webp" alt="Duas malas de viagem e uma nécessaire em rosé" width="1254" height="1254" fetchpriority="high" draggable="false">
+          </button>
+          <button class="round fav" id="favorite" aria-label="Salvar nos favoritos" aria-pressed="false"><span data-icon="heart"></span></button>
+          <button class="round previous" data-move="-1" aria-label="Foto anterior"><span data-icon="left"></span></button>
+          <button class="round next" data-move="1" aria-label="Próxima foto"><span data-icon="right"></span></button>
+          <button class="round expand" id="expand" aria-label="Ver em tela cheia"><span data-icon="expand"></span></button>
+          <span id="counter">1 / 5</span>
+          <span id="sample" hidden>Detalhe em rosé</span>
+        </div>
+        <div class="thumbs" id="thumbs" aria-label="Escolha uma foto"></div>
+        <div class="sr" id="galleryLive" aria-live="polite"></div>
+      </div>
+      <div class="choices">
+        <h1 id="title">Kit de malas de viagem com nécessaire – 3 peças</h1>
+        <div class="score">
+          <strong>4,9</strong><span id="stars" aria-label="de 5 estrelas"></span>
+          <span class="sep"></span>
+          <span>182 vendas no anúncio<span class="orig"> original</span></span>
+          <button id="source" aria-label="Origem da nota e das vendas" aria-haspopup="dialog"><span data-icon="info"></span></button>
+        </div>
+        <div class="price-row" aria-live="polite" aria-atomic="true">
+          <div class="previous-price">De <s id="originalAmount">R$ 229,90</s> por</div>
+          <div class="price"><span>R$</span> <span id="amount">89,90</span></div>
+          <div class="sale"><span data-icon="tag"></span>Oferta de fim de ano</div>
+        </div>
+        <div class="divider"></div>
+        <div class="color-options">
+          <div class="caption"><strong>Cor</strong><span class="line"></span><span id="colorName" aria-live="polite">Rosé</span></div>
+          <div class="swatches" id="colors" role="group" aria-label="Cor do kit"></div>
+        </div>
+        <div class="size-options">
+          <div class="caption"><strong>Tamanho das malas</strong><button id="sizeGuide" class="under" aria-haspopup="dialog"><span data-icon="ruler"></span>Guia de medidas</button></div>
+          <div id="sizes" role="group" aria-label="Tamanho das duas malas"></div>
+        </div>
+        <div class="quantity">
+          <label for="qty">Quantidade</label>
+          <div class="step">
+            <button id="minus" aria-label="Diminuir quantidade" disabled><span data-icon="minus"></span></button>
+            <input id="qty" value="1" type="number" inputmode="numeric" min="1" max="99" aria-label="Quantidade de kits">
+            <button id="plus" aria-label="Aumentar quantidade"><span data-icon="plus"></span></button>
+          </div>
+        </div>
+        <div class="delivery">
+          <span data-icon="truck"></span><div><strong>Frete grátis</strong><span>Entrega em <b>3 a 5 dias úteis</b></span></div>
+        </div>
+        <div class="actions">
+          <button class="btn soft" id="add"><span data-icon="cartPlus"></span><span>Adicionar ao carrinho</span></button>
+          <button class="btn primary" id="buy">Comprar agora</button>
+        </div>
+      </div>
+    </section>
+    <section class="info" id="detalhes" aria-labelledby="detailsTitle">
+      <h2 id="detailsTitle">Detalhes do produto</h2>
+      <div class="features">
+        <div><span data-icon="case"></span><div><h3>Casco rígido em ABS</h3><p>Ajuda a proteger seus pertences durante o transporte.</p></div></div>
+        <div><span data-icon="wheel"></span><div><h3>Rodas silenciosas 360°</h3><p>Mude de direção sem precisar inclinar a mala.</p></div></div>
+        <div><span data-icon="vanity"></span><div><h3>Nécessaire de 12″</h3><p>Deixe documentos e itens de higiene sempre à mão.</p></div></div>
+      </div>
+      <div class="more">
+        <img src="assets/viagem.webp" alt="Conjunto rosé perto da janela de um aeroporto" loading="lazy" width="650" height="650">
+        <div>
+          <h2>Dúvidas frequentes</h2>
+          <details open><summary>O que vem no kit?</summary><p>São duas malas com rodinhas e uma nécessaire de 12″, todas na cor escolhida. Você pode escolher o par de malas de 18″ e 20″ ou de 19″ e 20,5″.</p></details>
+          <details><summary>Qual tamanho escolher?</summary><p>O par de 18″ e 20″ é o mais compacto. Se você costuma levar mais roupas, escolha o de 19″ e 20,5″. A nécessaire tem o mesmo tamanho nos dois conjuntos.</p><button class="under open-guide">Comparar tamanhos</button></details>
+          <details><summary>Posso levar as malas na cabine?</summary><p>O limite de tamanho, peso e quantidade de volumes varia conforme a companhia aérea e a tarifa. Confira as regras do seu voo e considere as rodas e as alças ao medir cada peça.</p></details>
+          <details><summary>Como funciona a entrega?</summary><p>O frete é grátis para todo o Brasil. O prazo estimado é de 3 a 5 dias úteis após a confirmação do pagamento.</p></details>
+          <small>Imagens ilustrativas. A cor e os detalhes de acabamento podem variar.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="viewer" aria-label="Fotos ampliadas">
+    <div class="lightbox">
+      <button class="round close" aria-label="Fechar galeria" data-close><span data-icon="x"></span></button>
+      <div id="zoomArea"><img id="bigPhoto" alt="" draggable="false"></div>
+      <button class="round previous" data-move="-1" aria-label="Foto anterior"><span data-icon="left"></span></button>
+      <button class="round next" data-move="1" aria-label="Próxima foto"><span data-icon="right"></span></button>
+      <div id="photoCaption" aria-live="polite"></div>
+    </div>
+  </dialog>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <div class="panel-inner">
+      <div class="panel-head"><h2 id="panelTitle"></h2><button class="round" data-close aria-label="Fechar"><span data-icon="x"></span></button></div>
+      <div id="panelBody"></div>
+      <div id="panelFoot"></div>
+    </div>
+  </dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+
+<footer class="store-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+                <h4>ATENDIMENTO AO CLIENTE</h4>
+                <a href="/ajuda">Central de Ajuda</a>
+                <a href="/como-comprar">Como Comprar</a>
+                <a href="/pagamentos">Métodos de Pagamento</a>
+                <a href="/garantia">Garantia</a>
+                <a href="/devolucao">Devolução e Reembolso</a>
+                <a href="/contato">Fale Conosco</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <a href="/sobre">Quem Somos</a>
+                <a href="/termos">Termos de Uso</a>
+                <a href="/privacidade">Política de Privacidade</a>
+                <a href="/entrega">Política de Entrega</a>
+                <a href="#inicio">Ofertas da Semana</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>FORMAS DE PAGAMENTO</h4>
+
+                <div class="payment-methods">
+                    <span class="payment-card visa">VISA</span>
+
+                    <span class="payment-card mastercard">
+                        <i></i><i></i>
+                    </span>
+
+                    <span class="payment-card pix">PIX</span>
+
+                    <span class="payment-card boleto">
+                        <span class="barcode"></span>
+                        BOLETO
+                    </span>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <a href="/redes">Facebook</a>
+                <a href="/redes">Instagram</a>
+                <a href="/redes">TikTok</a>
+                <a href="/contato">WhatsApp</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>INFORMAÇÕES DE COMPRA</h4>
+
+                <div class="footer-info">
+                    <span data-icon="truck"></span>
+                    Entregas para todo o Brasil
+                </div>
+
+                <div class="footer-info">
+                    Consulte nossas condições de garantia
+                </div>
+
+                <div class="footer-info">
+                    Suporte ao cliente
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>
+                © 2026 Todos os direitos reservados.
+            </span>
+
+            <span>
+                País e região: Brasil | Português (BR)
+            </span>
+        </div>
+
+    </div>
+
+    <div class="footer-company">
+        <p>Razão Social: SHPS Tecnologia e Serviços Ltda.</p>
+        <p>CNPJ: 35.635.824/0001-12</p>
+        <p>Endereço:Avenida Brigadeiro Faria Lima, 3732 – Andares 22, 23 e 26, Itaim Bibi, São Paulo/SP, CEP 04538-132.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
